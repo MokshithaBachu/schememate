@@ -1,0 +1,39 @@
+[
+ {
+  "pid": "sample-belagavi",
+  "name": "SAMPLE partner (placeholder, not real)",
+  "type": "bank",
+  "state": "Karnataka",
+  "district": "Belagavi",
+  "address": "Sample data",
+  "schemes": [
+   "mudra",
+   "csis"
+  ],
+  "sample": true,
+  "status": "sample",
+  "verified": false,
+  "services": [],
+  "contact_email": null,
+  "contact_phone": null,
+  "website": null
+ },
+ {
+  "pid": "sample-pune",
+  "name": "SAMPLE partner (placeholder, not real)",
+  "type": "nbfc",
+  "state": "Maharashtra",
+  "district": "Pune",
+  "address": "Sample data",
+  "schemes": [
+   "mudra"
+  ],
+  "sample": true,
+  "status": "sample",
+  "verified": false,
+  "services": [],
+  "contact_email": null,
+  "contact_phone": null,
+  "website": null
+ }
+]
